@@ -49,10 +49,8 @@ doesn't recognise who made it and may warn you or block it.
 
 - **Windows SmartScreen** ("Windows protected your PC"): click **More info**, then
   **Run anyway**.
-- **Windows Smart App Control** blocks unsigned apps outright, with no way to allow one. If it's
-  on, Mascot can't be installed until it's switched off: **Windows Security → App & browser
-  control → Smart App Control → Off**. Switching it off can't be undone without reinstalling
-  Windows, so only do this if you're comfortable with that.
+- **Windows Smart App Control** may block Mascot because it isn't signed, and Windows doesn't let
+  you allow just one app. Mascot hasn't been tested with Smart App Control turned on.
 - **Your antivirus** may flag a new, unsigned download. If it does, you can allow it, or report
   it to the antivirus maker as a false positive.
 - **Linux**: make the AppImage executable (`chmod +x Mascot-Downloader-*.AppImage`), or install
