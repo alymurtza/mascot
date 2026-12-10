@@ -9,15 +9,17 @@ Wi-Fi, Ethernet and your phone's connection, together.</p>
 <a href="https://chromewebstore.google.com/detail/jdbajgaajkoafbdfgnldbfmloclfgnjg"><b>Browser extension</b></a> ·
 <a href="https://www.patreon.com/AnalyticAly"><b>Support Mascot</b></a></p>
 
-<p align="center"><img src="images/downloads.png" alt="Mascot's Downloads page: the total speed over Ethernet and Wi-Fi together, and two downloads in progress"></p>
+<p align="center"><img src="images/downloads.png" alt="Mascot's Downloads page: a live speed chart with Ethernet and Wi-Fi working on the same download"></p>
 
 - **Every network at once.** Each file is split into pieces, and every network you allow
   fetches pieces at the same time.
 - **Backup links.** The same file on other servers is used at the same time.
 - **Backup networks.** A network kept in reserve takes over when your main ones drop.
-- **Queue and schedule.** How many run at once, download hours, speed limits for set hours,
-  and sleep or shut down when everything finishes.
-- **Data limits** per network, and a history of the data each one used.
+- **Network groups** with your own names, icons and colours, a live speed chart split by group,
+  and the data each one used.
+- **Speed and schedule.** A total speed limit, a lower limit for set hours, download hours on the
+  days you choose, how many run at once, and sleep or shut down when everything finishes.
+- **Data limits** per network.
 - **Torrents and magnet links**, with the files you choose.
 - **Groups**: files that belong together show as one, to start, pause or delete at once.
   Paste many links and they're added in the background while you carry on.
@@ -25,7 +27,9 @@ Wi-Fi, Ethernet and your phone's connection, together.</p>
 - **Browser extension** for Chrome, Brave and Edge.
 - **Picks up where it left off** after a dropped connection, a restart or a crash.
 
-<p align="center"><img src="images/networks.png" alt="The Networks page: Ethernet and Wi-Fi always in use, an iPhone kept as a backup, and the data each used"></p>
+<p align="center"><img src="images/networks.png" alt="The Networks page: Ethernet, Wi-Fi and Phone groups with their speeds, and the data used in the last 14 days"></p>
+
+<p align="center"><img src="images/speed.png" alt="The Speed page: a speed limit for weekday working hours, drawn on the week"></p>
 
 ## Install
 
@@ -35,6 +39,8 @@ Download from the [Releases page](https://github.com/alymurtza/mascot/releases):
 |---|---|
 | Windows 10 and 11 | `Mascot-Downloader-Setup.exe` |
 | Linux | `Mascot-Downloader-x86_64.AppImage` (any distribution) or `mascot-downloader_amd64.deb` (Ubuntu, Debian) |
+
+On Windows you can also install it with `winget install alymurtza.Mascot`.
 
 A macOS version isn't available yet.
 
